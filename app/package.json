@@ -1,0 +1,16 @@
+{
+    "name": "img-cron",
+    "version": "1.0.0",
+    "description": "conda env list source activate ml cd cron python3 stocks_lstm1.py python3 pub_pse_lstm.py python3 pub_pse_backtest.py",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "sh ./entrypoint.sh"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "nodemailer": "^6.5.0",
+        "puppeteer": "^8.0.0"
+    }
+}
